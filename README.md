@@ -11,6 +11,9 @@ Every fix below was tested on my own setup (ROG Ally / Windows). If something do
 ### Custom Robo V2 (N64) — Star Trinket beta fixes
 Blank save slots, black screens, Grand Battle crashes and leftover Japanese text. The patch applies on top of Star Trinket's beta and contains none of their work. See [custom-robo-v2/](custom-robo-v2/README.md).
 
+### Summon Night X: Tears Crown (DS) — v0.951 patch fails on clean dumps
+The English patch expects a ROM with its DSi signature block zeroed. A tiny prep patch fixes that; the translation itself comes from Englishsubs4all. See [summon-night-x/](summon-night-x/README.md).
+
 ### The 7th Saga — "The New Class" hack crashes at name entry
 **Symptom:** The game crashes at the name-entry screen, or character stats show impossible values in the 800s.
 
@@ -59,9 +62,6 @@ Rerun **Pandora** (or your behavior generator) after any animation change. A sta
 With an overhaul like Immersive College of Winterhold plus Base Object Swapper rules, the `MGMagicFirePillar01` effect can end up showing `Clutter_manhole_01.dds` (in `Textures\Winterhold\`). Check your BOS swap rules for that object.
 
 ---
-
-## Coming soon
-- **Summon Night X: Tears Crown (DS):** why the Englishsubs4all v0.951 patch fails on clean ROM dumps, with a small prep fix. The translation patch itself comes from the translator's GBAtemp thread.
 
 ## Credits
 - Custom Robo V2 translation: **Star Trinket Translations** (disbanded). History: [r/customrobo post](https://www.reddit.com/r/customrobo/s/zh6eafjUdM)

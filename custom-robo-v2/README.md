@@ -39,6 +39,12 @@ The community guide lists workarounds for the beta. With this patch you don't ne
 - **White save slots that soft-lock** when started (the wrong save type).
 - **Crashing when skipping dialogue in shaking text boxes** (many in Takuma Academy).
 
+## Untested: avoid the lackey in the bed room
+Near the end of the main story there's a lone generic lackey in a room full of beds.
+The community guide says **talking to him soft-locks the beta**. I haven't tested whether
+this patch fixes it, so **don't talk to him** and save before entering that room.
+If you test it, please open an issue with the result.
+
 ## Notes
 - **Project64:** set Save Type to 16-kbit EEPROM in the game's settings. mupen64plus-based
   emulators (RetroArch, simple64, RMG), ares, EverDrive 64 and SummerCart64 detect it automatically.

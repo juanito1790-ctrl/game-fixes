@@ -21,6 +21,7 @@ You apply it **on top of** their beta, which you get from its original source.
 1. Start with the Japanese ROM in **.z64 (big-endian)** format.
    MD5 `115118DD5E0F02D82BA1BF070A7B78F1`
 2. Apply **Star Trinket's Custom Robo V2 beta patch** (`Custom_Robo_V2_Beta_v1.0.xdelta`) with xdelta.
+   The community [Custom Robo V2 English Patch Guide](https://docs.google.com/document/d/1urFfaK3tyU46fJrpiXRZy3mFue0FkPGaY1TB0a6KuHk/edit) links to the beta and explains xdeltaUI step by step.
    Result MD5 `40BACE56FB06114D816680CD7D2EFA7A`
 3. Apply `CustomRoboV2_fixes_v1.50_apply-on-beta.bps` to that result with
    [Floating IPS (Flips)](https://github.com/Alcaro/Flips) or any BPS patcher.
@@ -32,6 +33,11 @@ For injecting into a Wii VC WAD (for example with FriishProduce), apply
 Result MD5 `F33666C2AFA91FD237BB01993B66B13F`.
 It differs from the regular build only in the header ID bytes (0x3C–0x3F): it keeps the original
 game ID that Virtual Console expects instead of the save-type tag emulators read.
+
+## Known beta problems this patch fixes
+The community guide lists workarounds for the beta. With this patch you don't need them for:
+- **White save slots that soft-lock** when started (the wrong save type).
+- **Crashing when skipping dialogue in shaking text boxes** (many in Takuma Academy).
 
 ## Notes
 - **Project64:** set Save Type to 16-kbit EEPROM in the game's settings. mupen64plus-based

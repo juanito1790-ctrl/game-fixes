@@ -81,6 +81,9 @@ With an overhaul like Immersive College of Winterhold plus Base Object Swapper r
 
 ---
 
+## Tools
+The scripts behind these patches are in [tools/](tools/README.md), for anyone who wants to dig in.
+
 ## Credits
 - Custom Robo V2 translation: **Star Trinket Translations** (disbanded). History: [r/customrobo post](https://www.reddit.com/r/customrobo/s/zh6eafjUdM)
 - Summon Night X: Tears Crown translation: **Englishsubs4all** ([GBAtemp thread](https://gbatemp.net/threads/summon-night-x-tears-crown-translation.484998/))

@@ -1,6 +1,6 @@
 # Summon Night X: Tears Crown (DS) — why the v0.951 English patch fails, and a prep fix
 
-This folder has **no translation content**. The translation is by **Englishsubs4all**.
+This folder contains none of Englishsubs4all's work. The translation is by **Englishsubs4all**.
 Get their patch from the [GBAtemp thread](https://gbatemp.net/threads/summon-night-x-tears-crown-translation.484998/).
 
 ## The problem
@@ -17,6 +17,19 @@ The v0.951 patch was made from a copy of the ROM with 3.5 KB of signature data
    (No patcher? Zero bytes 0x200–0xFFF in a hex editor. It's the same thing.)
 3. Apply Englishsubs4all's v0.951 xdelta patch to that file as normal.
    Result MD5 `9F029BDD8156081DC36E2BEB12FD865C`, CRC32 `43F97788`
+
+## Optional: extra fixes on top of v0.951
+`SummonNightX_fixes_apply-on-v0.951.bps` is my own follow-up work, applied **after** step 3.
+It contains only the changes I made, not the v0.951 translation.
+
+4. Apply `SummonNightX_fixes_apply-on-v0.951.bps` to the v0.951 ROM (MD5 `9F029BDD8156081DC36E2BEB12FD865C`).
+   Result MD5 `26B3E0CEA8699D980E2A2A9E81A2285E`
+
+What it changes:
+- Title screen logo and about 20 other screen graphics (menus, shop, options, battle, map, memories)
+- Voice Theater and ending text
+- Text corrections across items, skills, summons, characters, shops, saves, story events and bond (confidence) scenes
+- Supporting code changes in three overlays
 
 ## Notes
 - This is a beta translation (99% of text). Any bugs in the translation itself are still there.

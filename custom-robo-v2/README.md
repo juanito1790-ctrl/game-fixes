@@ -1,0 +1,35 @@
+# Custom Robo V2 (N64) — fixes for the Star Trinket beta (v1.50)
+
+This patch contains **only my fixes**. It does not include Star Trinket's translation.
+You apply it **on top of** their beta, which you get from its original source.
+
+## What it fixes
+- **Blank save slots / black screen after the main menu.** The beta changed the ROM header,
+  so emulators gave the game the wrong save type (4Kbit EEPROM). The header now declares
+  16Kbit EEPROM and the header checksum is recalculated.
+- **Text freeze** when fast-forwarding through screen-shake lines.
+- **Black screen after the ending credits.**
+- **Grand Battle:** Battle Rules crash, towers not checking trophy requirements, and buildings
+  (like Kengo's fort) failing because of Japanese/English name mismatches.
+- **Challenge battles** broken by a mistranslated rental part ("Ray II").
+- **Text the beta left in Japanese:** glossary, strategy advice, part descriptions, menus,
+  stage names, name entry, file/save messages, and several menu graphics.
+
+## How to apply
+1. Start with the Japanese ROM in **.z64 (big-endian)** format.
+   MD5 `115118DD5E0F02D82BA1BF070A7B78F1`
+2. Apply **Star Trinket's Custom Robo V2 beta patch** (`Custom_Robo_V2_Beta_v1.0.xdelta`) with xdelta.
+   Result MD5 `40BACE56FB06114D816680CD7D2EFA7A`
+3. Apply `CustomRoboV2_fixes_v1.50_apply-on-beta.bps` to that result with
+   [Floating IPS (Flips)](https://github.com/Alcaro/Flips) or any BPS patcher.
+   Result MD5 `1C138BD0729C438A139CD7C72B8148E0`
+
+## Notes
+- **Project64:** set Save Type to 16-kbit EEPROM in the game's settings. mupen64plus-based
+  emulators (RetroArch, simple64, RMG), ares, EverDrive 64 and SummerCart64 detect it automatically.
+- Delete any save made with the unfixed beta.
+- Still Japanese: text drawn into some graphics (controller diagram, title logo) and debug labels.
+
+## Credits
+Translation: **Star Trinket Translations** (disbanded). Their beta is their work, so please get it
+from them. Project history: [r/customrobo post](https://www.reddit.com/r/customrobo/s/zh6eafjUdM)

@@ -8,6 +8,9 @@ Every fix below was tested on my own setup (ROG Ally / Windows). If something do
 
 ## Retro games
 
+### Custom Robo V2 (N64) — Star Trinket beta fixes
+Blank save slots, black screens, Grand Battle crashes and leftover Japanese text. The patch applies on top of Star Trinket's beta and contains none of their work. See [custom-robo-v2/](custom-robo-v2/README.md).
+
 ### The 7th Saga — "The New Class" hack crashes at name entry
 **Symptom:** The game crashes at the name-entry screen, or character stats show impossible values in the 800s.
 
@@ -58,7 +61,6 @@ With an overhaul like Immersive College of Winterhold plus Base Object Swapper r
 ---
 
 ## Coming soon
-- **Custom Robo V2 (N64):** fixes for the Star Trinket beta (wrong save type causing blank save slots and a black screen, plus crash fixes and the text the beta left in Japanese). The patch will apply **on top of** the original Star Trinket beta, which you get from its original source.
 - **Summon Night X: Tears Crown (DS):** why the Englishsubs4all v0.951 patch fails on clean ROM dumps, with a small prep fix. The translation patch itself comes from the translator's GBAtemp thread.
 
 ## Credits

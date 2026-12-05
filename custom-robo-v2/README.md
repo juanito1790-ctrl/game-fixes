@@ -24,6 +24,13 @@ You apply it **on top of** their beta, which you get from its original source.
    [Floating IPS (Flips)](https://github.com/Alcaro/Flips) or any BPS patcher.
    Result MD5 `1C138BD0729C438A139CD7C72B8148E0`
 
+## Wii Virtual Console version
+For injecting into a Wii VC WAD (for example with FriishProduce), apply
+`CustomRoboV2_fixes_v1.50_WiiVC_apply-on-beta.bps` in step 3 instead.
+Result MD5 `F33666C2AFA91FD237BB01993B66B13F`.
+It differs from the regular build only in the header ID bytes (0x3C–0x3F): it keeps the original
+game ID that Virtual Console expects instead of the save-type tag emulators read.
+
 ## Notes
 - **Project64:** set Save Type to 16-kbit EEPROM in the game's settings. mupen64plus-based
   emulators (RetroArch, simple64, RMG), ares, EverDrive 64 and SummerCart64 detect it automatically.

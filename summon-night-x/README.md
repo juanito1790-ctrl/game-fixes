@@ -19,6 +19,8 @@ The v0.951 patch was made from a copy of the ROM with 3.5 KB of signature data
    Result MD5 `9F029BDD8156081DC36E2BEB12FD865C`, CRC32 `43F97788`
 
 ## Optional: extra fixes on top of v0.951
+> **⚠️ Work in progress.** These follow-up fixes are still being tested. Expect bugs, and keep a backup of your saves.
+
 `SummonNightX_fixes_apply-on-v0.951.bps` is my own follow-up work, applied **after** step 3.
 It contains only the changes I made, not the v0.951 translation.
 

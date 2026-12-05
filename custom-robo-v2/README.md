@@ -1,5 +1,7 @@
 # Custom Robo V2 (N64) — fixes for the Star Trinket beta (v1.50)
 
+> **✅ Fully tested:** played through the story, the ending credits and the Grand Battle post-game, on emulator and Wii VC.
+
 This patch contains **only my fixes**. It does not include Star Trinket's translation.
 You apply it **on top of** their beta, which you get from its original source.
 

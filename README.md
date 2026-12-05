@@ -8,12 +8,14 @@ Every fix below was tested on my own setup (ROG Ally / Windows). If something do
 
 ## Retro games
 
-### Custom Robo V2 (N64) — Star Trinket beta fixes
+### Custom Robo V2 (N64) — Star Trinket beta fixes ✅ fully tested
 **Search terms:** Custom Robo V2 English patch blank save slots, white save file, black screen after main menu, freezes, Project64 save type, Star Trinket beta not working.
 
 Blank save slots, black screens, Grand Battle crashes and leftover Japanese text. The patch applies on top of Star Trinket's beta and contains none of their work. See [custom-robo-v2/](custom-robo-v2/README.md).
 
 ### Summon Night X: Tears Crown (DS) — v0.951 patch fails on clean dumps
+**Status:** the prep fix is verified. The optional follow-up fixes are **work in progress and still being tested.**
+
 **Error messages:** `xdelta3: target window checksum mismatch: XD3_INVALID_INPUT`, Delta Patcher "checksum mismatch", patched ROM won't boot / white screen.
 
 The English patch expects a ROM with its DSi signature block zeroed. A tiny prep patch fixes that; the translation itself comes from Englishsubs4all. See [summon-night-x/](summon-night-x/README.md).

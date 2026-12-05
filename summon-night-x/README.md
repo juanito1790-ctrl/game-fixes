@@ -35,5 +35,5 @@ What it changes:
 
 ## Notes
 - This is a beta translation (99% of text). Any bugs in the translation itself are still there.
-- The finished ROM has no DSi signature block. That doesn't matter on emulators or flashcarts.
-  On a DSi or 3DS, launch it through TWiLight Menu++ or nds-bootstrap.
+- The finished ROM has no DSi signature block. That doesn't matter on emulators or flashcarts:
+  it plays fine from an **R4 flashcart on a DSi** (that's how I play it). To launch it from the DSi/3DS menu without a flashcart, use TWiLight Menu++ or nds-bootstrap.

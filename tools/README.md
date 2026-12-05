@@ -7,7 +7,7 @@ No ROMs, game files, savestates or other people's translations are included.
 | Folder | Game | What's in it |
 |---|---|---|
 | [custom-robo-v2/](custom-robo-v2/) | Custom Robo V2 (N64) | LZ (de)compressor, script text editor, ROM checksum fixer, Wii save helper, emulator test scripts, and the one-off fix scripts for each patch version (`v142.py`…`v147.py`, `towerfix.py`) |
-| [black-matrix/](black-matrix/) | Black/Matrix (Sega Saturn) | Saturn CD image reader/writer, script dumper and rebuilder, text and font helpers, movie extract/insert, and a **Duck TrueMotion 1 encoder** with subtitle burn-in. Has its own README. |
+| [black-matrix/](black-matrix/) | Black/Matrix (Sega Saturn) | Saturn CD image reader/writer, script dumper and rebuilder, text and font helpers, movie extract/insert, and a **Duck TrueMotion 1 encoder** with subtitle burn-in. ⚠️ The script tools need a character table that isn't included. Has its own README. |
 | [summon-night-x/](summon-night-x/) | Summon Night X: Tears Crown (DS) | NDS ROM filesystem and Nitro format tools, script dump/find/apply with width checks, graphics editor, font tools, build-and-patch pipeline, emulator automation (needs py-desmume). Has its own README. **Work in progress.** |
 
 ### Looking for Black/Matrix in English?

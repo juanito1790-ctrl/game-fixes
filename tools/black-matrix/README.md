@@ -3,6 +3,10 @@
 General-purpose tools for poking at the Japanese Black/Matrix disc. No game text, translation or game files are included.
 For the English translation, go to **[retrogamingreloaded/black-matrix-translation](https://github.com/retrogamingreloaded/black-matrix-translation)**.
 
+> **⚠️ Heads up: the character table isn't included.** `bm_dump.py`, `scenario.py` and the text helpers need a
+> `.tbl` file that maps the game's 16-bit glyph codes to characters. You'll have to build it yourself from the font in
+> `SYSTEM.DAT` (each glyph's position in the font is its text code). Without it, the script tools won't run.
+
 | File | What it does |
 |---|---|
 | `cdimage.py` | Read/write files inside a Saturn MODE1/MODE2 .bin track (sector headers and EDC/ECC handled) |
